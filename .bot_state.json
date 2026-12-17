@@ -1,19 +1,19 @@
 {
-  "last_bar": 1797527700,
-  "last_action": "BUY",
-  "last_sent_price": 3691.03663,
+  "last_bar": 1797541200,
+  "last_action": "WAIT",
+  "last_sent_price": 3699.73641,
   "update_offset": 343171538,
   "paper": {
     "open": {
       "side": "BUY",
       "entry": 3691.03663,
-      "stop_loss": 3660.6646063214284,
+      "stop_loss": 3691.03663,
       "original_stop_loss": 3660.6646063214284,
       "take_profit_1": 3703.696266785714,
       "take_profit_2": 3712.136024642857,
       "risk": 30.372023678571622,
       "opened_bar": 1797527700,
-      "tp1_hit": false
+      "tp1_hit": true
     },
     "history": [
       {
@@ -897,7 +897,7 @@
         "close_reason": "\u0e16\u0e36\u0e07 TP1 \u0e41\u0e25\u0e30 TP2"
       }
     ],
-    "last_signal_bar": 1797527700,
-    "last_signal_action": "BUY"
+    "last_signal_bar": 1797541200,
+    "last_signal_action": "WAIT"
   }
 }
