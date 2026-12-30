@@ -1,20 +1,10 @@
 {
-  "last_bar": 1798624800,
-  "last_action": "SELL",
-  "last_sent_price": 3550.75484,
+  "last_bar": 1798651800,
+  "last_action": "WAIT",
+  "last_sent_price": 3516.24254,
   "update_offset": 343171538,
   "paper": {
-    "open": {
-      "side": "SELL",
-      "entry": 3542.98848,
-      "stop_loss": 3560.4555365714286,
-      "original_stop_loss": 3560.4555365714286,
-      "take_profit_1": 3537.7955142857145,
-      "take_profit_2": 3534.3335371428575,
-      "risk": 17.467056571428657,
-      "opened_bar": 1798581600,
-      "tp1_hit": false
-    },
+    "open": null,
     "history": [
       {
         "side": "SELL",
@@ -991,9 +981,25 @@
         "result_r": -1.0,
         "result": "LOSS",
         "close_reason": "\u0e16\u0e36\u0e07 SL"
+      },
+      {
+        "side": "SELL",
+        "entry": 3542.98848,
+        "stop_loss": 3560.4555365714286,
+        "original_stop_loss": 3560.4555365714286,
+        "take_profit_1": 3537.7955142857145,
+        "take_profit_2": 3534.3335371428575,
+        "risk": 17.467056571428657,
+        "opened_bar": 1798581600,
+        "tp1_hit": false,
+        "closed_bar": 1798651800,
+        "exit": 3534.3335371428575,
+        "result_r": 0.396,
+        "result": "WIN",
+        "close_reason": "\u0e16\u0e36\u0e07 TP1 \u0e41\u0e25\u0e30 TP2"
       }
     ],
-    "last_signal_bar": 1798624800,
-    "last_signal_action": "SELL"
+    "last_signal_bar": 1798651800,
+    "last_signal_action": "WAIT"
   }
 }
